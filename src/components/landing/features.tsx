@@ -6,7 +6,7 @@ import { MagicCard } from "@/components/ui/magic-card";
 
 const Features = () => {
     return (
-        <div className="relative flex flex-col items-center justify-center w-full py-24 md:py-28">
+        <div id="features" className="relative flex scroll-mt-28 flex-col items-center justify-center w-full py-24 md:py-28">
             <Container>
                 <div className="flex flex-col items-center text-center max-w-2xl mx-auto">
                     <h2 className="text-2xl md:text-4xl lg:text-5xl font-heading font-semibold leading-tight tracking-tight mt-4">

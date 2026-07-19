@@ -15,7 +15,7 @@ import { HostControlDialog } from '@/components/room/host-control-dialog';
 import { useFullscreenChatOverlay } from '@/hooks/use-fullscreen-chat-overlay';
 import { parseVideoUrl } from '@/lib/video-utils';
  
-const DEFAULT_VIDEO_URL = 'https://youtu.be/M2or_zdYA7g?si=t3qNhKw2l6tQoPg-';
+const DEFAULT_VIDEO_URL = 'https://youtu.be/ZmKy_fnRM_E?si=cnh00XdfEKlWm_zs';
   
 export default function RoomPage() {
   const params = useParams();
